@@ -24,5 +24,5 @@ I’m especially interested in how well-structured data can improve decision-mak
 - Teamwork
 
 ## 📫 Connect With Me
-- GitHub: 
+- GitHub: https://github.com/10-DevOps/Emmanuel
 
