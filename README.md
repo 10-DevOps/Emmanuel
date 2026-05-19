@@ -1,14 +1,23 @@
-# Hi there 👋
+# Hello, I am Emmanuel 👋
 
-I'm Water, a Production Operator who enjoys learning new technology and working on creative projects.  
+Aspiring data Engineer in training, working with Python, SQL, Spark, VS Code, and AWS. I focus on building and optimizing data pipelines, preparing and structuring raw data from the bottom of the data pyramid to provide clean, reliable datasets for Data Analysts and Data Scientists to drive insights and analysis.
 
 ## 🚀 About Me
-- 🔧 Production Operator
-- 💻 Interested in coding and GitHub projects
-- 🌱 Currently learning and improving my skills
-- 🎯 Goal: Build useful and fun projects
+
+I enjoy working on practical data problems and improving how data moves through systems. My interest lies in making data more accessible, reliable, and useful for downstream analysis. I am continuously learning new tools and techniques in data engineering and cloud environments, with a focus on building real-world skills through hands-on projects.
+
+I’m especially interested in how well-structured data can improve decision-making and support analytics at scale.
 
 ## 🛠 Skills
+- Python
+- SQL
+- Apache Spark
+- AWS
+- Terraform
+- Docker
+- VS Code
+- Data Pipelines (ETL)
+- Data Cleaning & Transformation -Data Preparation
 - Git & GitHub
 - Basic Programming
 - Problem Solving
@@ -17,4 +26,3 @@ I'm Water, a Production Operator who enjoys learning new technology and working 
 ## 📫 Connect With Me
 - GitHub: 
 
-Thanks for visiting my profile! 😄
