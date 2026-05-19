@@ -25,4 +25,6 @@ I’m especially interested in how well-structured data can improve decision-mak
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/10-DevOps/Emmanuel
+- Linkedin: www.linkedin.com/in/emmanuel-akinbola
+
 
